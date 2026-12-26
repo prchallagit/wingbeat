@@ -2,3 +2,4 @@ serve.cjs
 README.md
 .gitattributes
 .gitignore
+dist/

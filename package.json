@@ -1,0 +1,13 @@
+{
+  "name": "wingbeat",
+  "private": true,
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node serve.cjs",
+    "dev": "node serve.cjs",
+    "test": "node --test scripts/game.test.cjs",
+    "build": "npm test && node scripts/build.cjs"
+  }
+}
