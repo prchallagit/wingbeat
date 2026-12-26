@@ -1,0 +1,103 @@
+WINGBEAT ENCORE
+Project Reminisce
+Created by Pranav Reddy Challa
+Original concept by Elaine Le
+
+Inspired by the Fly Saber demonstration by Lyra Bubbles and collaborators. Wingbeat has original lettering, fly art, scoring, rhythm charts and sound effects. Gameplay videos use scripted mouse input in Microsoft Edge. The title and menu images come from the game.
+
+CHARACTERS
+
+Skin ideas by Pranav Reddy Challa. The five new costumes and their effects were drawn and animated in code with OpenAI Codex.
+
+Classic is the original Wingbeat fly.
+Mochi wears a bow and sends hearts.
+Agent Ace tips a fedora and changes suits.
+Nova sparks lightning on a five-hit combo.
+Drake breathes fire, frost or venom.
+Aurora wears a gown in six colors and scatters stars on Perfect hits.
+
+SONG SEARCH
+
+Apple’s iTunes Search API provides song titles and artist names. Players supply their own audio. Wingbeat maps the beats to four directions.
+
+SOUNDTRACK
+
+Touch (Drums) uses Wingbeat’s drum track at 167 BPM.
+
+After Hours by Kevin MacLeod (incompetech.com)
+Reformat https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1500020
+EDM Detection Mode https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1500026
+Monkeys Spinning Monkeys https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1400011
+Creative Commons Attribution 4.0 https://creativecommons.org/licenses/by/4.0/
+Transcoded MP3s, tempo options and faded excerpts with original charts.
+
+Fly Saber demo set by Kevin MacLeod (incompetech.com)
+Le Grand Chase https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1800021
+Fluffing a Duck https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100768
+Sneaky Adventure https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100644
+Pop Goes the Weasel https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100724
+Creative Commons Attribution 4.0 https://creativecommons.org/licenses/by/4.0/
+MP3 transcodes and faded excerpts. Pop Goes the Weasel ends after the main recording. Original Wingbeat charts.
+
+“Exit the Premises” Kevin MacLeod (incompetech.com)
+https://incompetech.com/music/royalty-free/index.html?Search=Search&isrc=USUAN1500029
+“Laser Groove” Kevin MacLeod (incompetech.com)
+https://incompetech.com/music/royalty-free/index.html?Search=Search&isrc=USUAN1700017
+“Cloud Dancer” Kevin MacLeod (incompetech.com)
+https://incompetech.com/music/royalty-free/index.html?Search=Search&isrc=USUAN2300007
+All three tracks are licensed under Creative Commons Attribution 4.0.
+https://creativecommons.org/licenses/by/4.0/
+
+“Neon” by Scott Buckley – released under CC-BY 4.0. www.scottbuckley.com.au
+https://www.scottbuckley.com.au/library/neon/
+https://creativecommons.org/licenses/by/4.0/
+
+“Once Tomorrow” by Josh Woodward, from Breadcrumbs. Via blocSonic and Free Music Archive. Creative Commons Attribution 3.0.
+https://freemusicarchive.org/music/Josh_Woodward/Breadcrumbs/JoshWoodward-Breadcrumbs-09-OnceTomorrow/
+https://creativecommons.org/licenses/by/3.0/
+
+The twelve recordings were transcoded for browser playback. Short mixes, previews and practice sections use excerpts with fades. The game layers hit sounds over playback. Echo Bloom uses a separate original synthesized score.
+
+The full gameplay video features Exit the Premises. The short trailer features excerpts from Exit the Premises, Laser Groove and Once Tomorrow. Include the relevant artist credit, song link and license in any public description alongside the art and research credits. Scott Buckley requests credit in the video description for videos using his music.
+
+ART AND TYPE
+
+The cloud layers in the game, video and cover images adapt Pixelated Sunset Behind the Clouds Game Background by CraftPix.net 2D Game Assets. Reframed, tinted and layered. OGA-BY 3.0.
+https://opengameart.org/content/pixelated-sunset-behind-the-clouds-game-background
+https://static.opengameart.org/OGA-BY-3.0.txt
+
+16×16 Flies by ARoachIFoundOnMyPillow served as an early reference. CC0.
+https://opengameart.org/content/16x16-flies
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Jersey 10, © 2023 The Soft Type Project Authors, and DM Sans, © 2014 The DM Sans Project Authors. SIL Open Font License 1.1.
+https://openfontlicense.org/open-font-license-official-text/
+
+STEERING
+
+Fly Saber, © 2026 John Courtney, MIT. Wingbeat uses a browser adaptation of its bc_950 visual-to-motor network with a cursor-driven light stimulus and a new continuous steering readout.
+https://github.com/jackie-0110/Fly-Saber/tree/c0c592d6b761163d3d7fb6924a1924a78b22fb5f
+
+MaleCNS v1.0 by FlyEM (HHMI Janelia), the University of Cambridge, MRC Laboratory of Molecular Biology and Google Research. The visual-to-motor subset packaged in Fly Saber was converted for offline use. The optional 3D detail view loads MaleCNS v1.0 neuron skeletons by body ID from the FlyEM public bucket and adapts coordinate scale, color, line widths and lighting. CC BY 4.0.
+https://male-cns.janelia.org/download/
+https://creativecommons.org/licenses/by/4.0/
+
+RESEARCH
+
+Lin et al. (2014), Fig 2C1. Approximate giant fiber pathway response latencies inspired a hypothetical change to model neuron time constants.
+https://doi.org/10.1007/s12264-013-1409-9
+
+Thomas R. Jahn and colleagues (2011). Detection of early locomotor abnormalities in a Drosophila model of Alzheimer’s disease. Approximate climbing-speed maxima were read from Figure 2h and rounded for use as virtual movement limits. CC BY 3.0.
+https://doi.org/10.1016/j.jneumeth.2011.01.026
+https://creativecommons.org/licenses/by/3.0/
+
+Jenifer C. Kaldun and colleagues (2021). Dopamine, sleep, and neuronal excitability modulate amyloid-β–mediated forgetting in Drosophila. Group means recalculated from S1 Table inform the Echo Bloom reminders. CC BY 4.0.
+https://doi.org/10.1371/journal.pbio.3001412
+https://doi.org/10.1371/journal.pbio.3001412.s008
+https://creativecommons.org/licenses/by/4.0/
+
+Consoulas and Duch, data for Thiem and colleagues (2024). Weekly climbing speeds from the Figure 3 worksheet, matched across weeks 8–11 and summarized for the optional aging modes. CC BY 4.0.
+https://zenodo.org/records/10629747
+https://creativecommons.org/licenses/by/4.0/
+
+The game includes the software and art license notices under Menu → Credits. These are educational interpretations of experiments in flies. No clinical inference can be drawn from play.
